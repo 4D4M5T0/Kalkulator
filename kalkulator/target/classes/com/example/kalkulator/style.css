@@ -1,0 +1,11 @@
+.equals-button {
+    -fx-background-color: #89CFF0;
+}
+
+.equals-button:hover {
+    -fx-background-color: derive(#89CFF0, 15%);
+}
+
+.equals-button:pressed {
+    -fx-background-color: derive(#89CFF0, -10%);
+}
